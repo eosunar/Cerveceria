@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="IPA sirviendose">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14110d"/><stop offset="1" stop-color="#3b2917"/></linearGradient><linearGradient id="beer" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efc268"/><stop offset="1" stop-color="#9f6123"/></linearGradient></defs>
+  <rect width="1200" height="520" fill="url(#bg)"/>
+  <rect x="760" y="80" width="100" height="170" rx="20" fill="#f4e8d4" opacity="0.18"/>
+  <path d="M810 250 C790 290 700 300 650 340" stroke="#efc268" stroke-width="18" stroke-linecap="round" opacity="0.7"/>
+  <rect x="530" y="150" width="220" height="300" rx="28" fill="#f4e8d4" opacity="0.13"/>
+  <rect x="550" y="245" width="180" height="190" rx="16" fill="url(#beer)" opacity="0.9"/>
+  <ellipse cx="640" cy="245" rx="90" ry="26" fill="#f8ebcd" opacity="0.68"/>
+  <text x="70" y="85" fill="#f4e9d7" font-size="46" font-family="Georgia, serif">IPA recien servida</text>
+</svg>

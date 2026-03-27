@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-label="IPA citrica">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17130e"/><stop offset="1" stop-color="#3c2a16"/>
+    </linearGradient>
+    <linearGradient id="beer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4c15b"/><stop offset="1" stop-color="#a9651f"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="560" fill="url(#bg)"/>
+  <circle cx="700" cy="90" r="120" fill="#ffd37a" opacity="0.18"/>
+  <rect x="330" y="130" width="240" height="340" rx="26" fill="#f5efe3" opacity="0.15"/>
+  <rect x="350" y="220" width="200" height="230" rx="16" fill="url(#beer)" opacity="0.88"/>
+  <ellipse cx="450" cy="220" rx="100" ry="28" fill="#fff2d0" opacity="0.7"/>
+  <text x="60" y="500" fill="#f3e6d0" font-size="54" font-family="Georgia, serif">IPA</text>
+  <text x="60" y="535" fill="#d6c19f" font-size="24" font-family="Arial, sans-serif">Pomelo · Resina · Final seco</text>
+</svg>

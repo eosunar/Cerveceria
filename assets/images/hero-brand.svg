@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Hero de marca cerveceria">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f0e0c"/>
+      <stop offset="55%" stop-color="#1b1814"/>
+      <stop offset="100%" stop-color="#2a2116"/>
+    </linearGradient>
+    <radialGradient id="foam" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#f4e1bd" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f4e1bd" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e0a84d"/>
+      <stop offset="100%" stop-color="#8e5c20"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <circle cx="1220" cy="240" r="300" fill="#c18b42" opacity="0.14"/>
+  <circle cx="300" cy="860" r="360" fill="#c18b42" opacity="0.08"/>
+  <rect x="670" y="220" width="280" height="520" rx="26" fill="#f8f1e3" opacity="0.12" stroke="#d8bc8f" stroke-opacity="0.45"/>
+  <rect x="690" y="330" width="240" height="380" rx="16" fill="url(#beer)" opacity="0.85"/>
+  <ellipse cx="810" cy="330" rx="128" ry="38" fill="url(#foam)"/>
+  <path d="M760 180 C790 120 850 120 890 170" stroke="#f4e1bd" stroke-opacity="0.45" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <text x="120" y="880" fill="#f5efe3" opacity="0.75" font-size="62" font-family="Georgia, serif" letter-spacing="3">COSACO NORTE</text>
+  <text x="120" y="935" fill="#d7c3a1" opacity="0.72" font-size="28" font-family="Arial, sans-serif" letter-spacing="6">CERVEZA HECHA CON CARACTER</text>
+</svg>

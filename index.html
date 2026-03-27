@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cosaco Norte | Cerveza Artesanal con Caracter</title>
+  <meta name="description" content="Cerveceria artesanal premium. Catalogo de lotes pequenos, barriles para eventos y tienda online de cerveza y merch." />
+  <meta name="theme-color" content="#12110f" />
+  <meta property="og:title" content="Cosaco Norte | Cerveza Artesanal con Caracter" />
+  <meta property="og:description" content="Lotes pequenos, sabor intenso y cultura cervecera independiente." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/hero-brand.svg" />
+  <link rel="preload" as="image" href="img/bar.jpg" fetchpriority="high" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="ambient-glow" aria-hidden="true"></div>
+  <header class="site-header">
+    <a href="#inicio" class="brand">COSACO NORTE</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="site-nav">
+      <a href="#nosotros">Nosotros</a>
+      <a href="#catalogo">Cervezas</a>
+      <a href="#barriles">Barriles</a>
+      <a href="tienda.html">Tienda</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero-cinematic" aria-label="Carrusel cinematografico de cerveza artesanal">
+      <section class="hero-carousel hero-carousel-full" aria-label="Carrusel de taproom y estilos de cerveza">
+        <div class="hero-top-ui">
+          <div class="hero-top-left">
+            <a class="hero-store-btn" href="tienda.html">TIENDA</a>
+          </div>
+          <p class="hero-top-brand">cosaco<span>norte</span></p>
+          <div class="hero-top-social" aria-label="Redes">
+            <a class="social-icon" href="#contacto" aria-label="Facebook" title="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M13.5 8H15V5h-1.5C10.7 5 9 6.8 9 9.5V11H7v3h2v5h3v-5h2.2l.8-3H12V9.5c0-.9.6-1.5 1.5-1.5Z" fill="currentColor"/>
+              </svg>
+            </a>
+            <a class="social-icon" href="#contacto" aria-label="Instagram" title="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M7.5 3h9A4.5 4.5 0 0 1 21 7.5v9A4.5 4.5 0 0 1 16.5 21h-9A4.5 4.5 0 0 1 3 16.5v-9A4.5 4.5 0 0 1 7.5 3Zm0 2A2.5 2.5 0 0 0 5 7.5v9A2.5 2.5 0 0 0 7.5 19h9a2.5 2.5 0 0 0 2.5-2.5v-9A2.5 2.5 0 0 0 16.5 5h-9ZM17.2 6.5a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2ZM12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8Zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z" fill="currentColor"/>
+              </svg>
+            </a>
+            <a class="social-icon" href="#contacto" aria-label="TikTok" title="TikTok">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M15 4h2.1c.2 1.5 1.3 2.8 2.9 3.2v2.1a6.6 6.6 0 0 1-3-.8V14a5 5 0 1 1-5-5c.3 0 .7 0 1 .1v2.1c-.3-.1-.7-.2-1-.2a2.9 2.9 0 1 0 2.9 2.9V4Z" fill="currentColor"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="carousel-track" id="heroCarouselTrack">
+          <figure class="carousel-slide is-active" data-kb="in" data-region="Taproom">
+            <img src="img/bar.jpg" alt="Taproom nocturno de Cosaco Norte" loading="eager" decoding="async" fetchpriority="high" />
+            <div class="carousel-overlay"></div>
+            <figcaption>
+              <h3 class="slide-title">Noche de Taproom</h3>
+              <p class="slide-subtitle">Barra activa, luz tenue y cerveza recien servida en el centro de la experiencia.</p>
+              <a class="slide-cta" href="#catalogo">Ver catalogo</a>
+            </figcaption>
+          </figure>
+          <figure class="carousel-slide" data-kb="out" data-region="Servicio">
+            <img src="img/bar2.jpg" alt="Servicio de cerveza en barra" loading="lazy" decoding="async" fetchpriority="low" />
+            <div class="carousel-overlay"></div>
+            <figcaption>
+              <h3 class="slide-title">Servicio con caracter</h3>
+              <p class="slide-subtitle">Cada vaso se sirve al momento para conservar aroma, espuma y temperatura ideal.</p>
+              <a class="slide-cta" href="#barriles">Solicitar barril</a>
+            </figcaption>
+          </figure>
+          <figure class="carousel-slide" data-kb="in" data-region="Cerveza">
+            <img src="img/img-beer.jpg" alt="Degustacion beer flight de temporada" loading="lazy" decoding="async" fetchpriority="low" />
+            <div class="carousel-overlay"></div>
+            <figcaption>
+              <h3 class="slide-title">Cerveza recien tirada</h3>
+              <p class="slide-subtitle">Color brillante, espuma viva y perfil fresco para disfrutar desde el primer sorbo.</p>
+              <a class="slide-cta" href="tienda.html">Ir a tienda</a>
+            </figcaption>
+          </figure>
+          <figure class="carousel-slide" data-kb="out" data-region="Exterior">
+            <img src="img/exterior-bar.jpg" alt="Exterior del bar artesanal" loading="lazy" decoding="async" fetchpriority="low" />
+            <div class="carousel-overlay"></div>
+            <figcaption>
+              <h3 class="slide-title">Exterior del Taproom</h3>
+              <p class="slide-subtitle">Nuestra casa cervecera en el barrio, punto de encuentro para comunidad y amigos.</p>
+              <a class="slide-cta" href="#contacto">Ver ubicacion</a>
+            </figcaption>
+          </figure>
+          <figure class="carousel-slide" data-kb="in" data-region="Comunidad">
+            <img src="img/people-in-the-bar.jpg" alt="Clientes en el taproom disfrutando cerveza" loading="lazy" decoding="async" fetchpriority="low" />
+            <div class="carousel-overlay"></div>
+            <figcaption>
+              <h3 class="slide-title">Momentos en comunidad</h3>
+              <p class="slide-subtitle">Brindis, conversación y buena cerveza: lo que realmente define la experiencia Cosaco.</p>
+              <a class="slide-cta" href="tienda.html">Comprar cerveza</a>
+            </figcaption>
+          </figure>
+        </div>
+
+        <button class="carousel-btn carousel-side left" id="carouselPrev" aria-label="Anterior">←</button>
+        <button class="carousel-btn carousel-side right" id="carouselNext" aria-label="Siguiente">→</button>
+
+        <div class="hero-bottom-ui">
+          <p id="carouselRegionPrev">← Taproom</p>
+          <div class="hero-bottom-center">
+            <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Indicadores de carrusel"></div>
+            <div class="carousel-progress" aria-hidden="true">
+              <span class="carousel-progress-bar" id="carouselProgressBar"></span>
+            </div>
+          </div>
+          <p id="carouselRegionNext">Servicio →</p>
+        </div>
+      </section>
+    </section>
+
+    <section id="nosotros" class="section about">
+      <div class="split reveal-up">
+        <article>
+          <p class="eyebrow">Sobre nosotros</p>
+          <h2>Una cerveceria de barrio con ambicion de culto.</h2>
+          <p>
+            Fermentamos en tandas pequenas para cuidar cada detalle:
+            agua ajustada por estilo, maltas seleccionadas y lúpulos frescos.
+            Nuestro manifiesto es simple: menos artificio, mas verdad en el vaso.
+          </p>
+          <p>
+            Cada receta se afina en taproom antes de embotellar.
+            Si no emociona en barra, no sale al catalogo.
+          </p>
+        </article>
+        <div class="about-card">
+          <h3>Filosofia</h3>
+          <ul>
+            <li>Ingredientes naturales y trazables</li>
+            <li>Produccion artesanal en lotes pequenos</li>
+            <li>Control de frescura por temporada</li>
+            <li>Comunidad local como laboratorio vivo</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogo" class="section catalog">
+      <div class="section-header reveal-up">
+        <p class="eyebrow">Catalogo inventado</p>
+        <h2>Selecciones de esta temporada</h2>
+        <p>Ocho etiquetas con identidad propia. Oscuras, lupuladas y salvajes en equilibrio.</p>
+        <div class="catalog-filters" role="tablist" aria-label="Filtro de estilos">
+          <button class="filter-chip is-active" data-filter="all" role="tab" aria-selected="true">Todo</button>
+          <button class="filter-chip" data-filter="IPA" role="tab" aria-selected="false">IPA</button>
+          <button class="filter-chip" data-filter="Stout" role="tab" aria-selected="false">Stout</button>
+          <button class="filter-chip" data-filter="Sour" role="tab" aria-selected="false">Sour</button>
+          <button class="filter-chip" data-filter="Porter" role="tab" aria-selected="false">Porter</button>
+          <button class="filter-chip" data-filter="Session IPA" role="tab" aria-selected="false">Session</button>
+        </div>
+      </div>
+      <div class="product-grid">
+        <article class="beer-card reveal-up" data-type="IPA">
+          <img class="beer-photo" src="assets/images/beers/ipa-loba.svg" alt="IPA citrica Loba del Asfalto" loading="lazy" decoding="async" fetchpriority="low" />
+          <span class="tag">IPA</span>
+          <h3>Loba del Asfalto</h3>
+          <p class="meta">6.7% ABV · 55 IBU</p>
+          <p>Pomelo, resina y final seco. Ataque citrico con amargor limpio.</p>
+          <p class="price">$89 MXN</p>
+          <button class="btn btn-ghost">Agregar al carrito</button>
+        </article>
+        <article class="beer-card reveal-up" data-type="Stout">
+          <img class="beer-photo" src="assets/images/beers/stout-carbon.svg" alt="Stout Carbon Nocturno con espuma cremosa" loading="lazy" decoding="async" fetchpriority="low" />
+          <span class="tag">Stout</span>
+          <h3>Carbon Nocturno</h3>
+          <p class="meta">7.2% ABV · 38 IBU</p>
+          <p>Cacao amargo, cafe tostado y cuerpo sedoso con espuma persistente.</p>
+          <p class="price">$96 MXN</p>
+          <button class="btn btn-ghost">Agregar al carrito</button>
+        </article>
+        <article class="beer-card reveal-up" data-type="Pale Ale">
+          <img class="beer-photo" src="assets/images/beers/pale-ruta.svg" alt="Pale Ale Ruta 14 de perfil fresco" loading="lazy" decoding="async" fetchpriority="low" />
+          <span class="tag">Pale Ale</span>
+          <h3>Ruta 14</h3>
+          <p class="meta">5.4% ABV · 32 IBU</p>
+          <p>Notas a mandarina y pan tostado. Perfil fresco para tardes largas.</p>
+          <p class="price">$82 MXN</p>
+          <button class="btn btn-ghost">Agregar al carrito</button>
+        </article>
+        <article class="beer-card reveal-up" data-type="Belgian Ale">
+          <img class="beer-photo" src="assets/images/beers/belgian-monasterio.svg" alt="Belgian Ale Monasterio Salvaje especiada" loading="lazy" decoding="async" fetchpriority="low" />
+          <span class="tag">Belgian Ale</span>
+          <h3>Monasterio Salvaje</h3>
+          <p class="meta">8.1% ABV · 24 IBU</p>
+          <p>Especias dulces, fruta madura y final calido de levadura belga.</p>
+          <p class="price">$104 MXN</p>
+          <button class="btn btn-ghost">Agregar al carrito</button>
+        </article>
+        <article class="beer-card reveal-up" data-type="Amber Ale">
+          <img class="beer-photo" src="assets/images/beers/amber-cobre.svg" alt="Amber Ale Cobre Frio acaramelada" loading="lazy" decoding="async" fetchpriority="low" />
+          <span class="tag">Amber Ale</span>
+          <h3>Cobre Frio</h3>
+          <p class="meta">5.9% ABV · 28 IBU</p>
+          <p>Caramelo ligero, nuez y un toque herbal que redondea el trago.</p>
+          <p class="price">$84 MXN</p>
+          <button class="btn btn-ghost">Agregar al carrito</button>
+        </article>
+        <article class="beer-card reveal-up" data-type="Sour">
+          <img class="beer-photo" src="assets/images/beers/sour-acido.svg" alt="Sour Acido Tropical con notas frutales" loading="lazy" decoding="async" fetchpriority="low" />
+          <span class="tag">Sour</span>
+          <h3>Acido Tropical</h3>
+          <p class="meta">4.8% ABV · 12 IBU</p>
+          <p>Maracuya, guayaba y acidez brillante. Ligera, viva y refrescante.</p>
+          <p class="price">$92 MXN</p>
+          <button class="btn btn-ghost">Agregar al carrito</button>
+        </article>
+        <article class="beer-card reveal-up" data-type="Porter">
+          <img class="beer-photo" src="assets/images/beers/porter-taller.svg" alt="Porter Taller 9 de chocolate y madera" loading="lazy" decoding="async" fetchpriority="low" />
+          <span class="tag">Porter</span>
+          <h3>Taller 9</h3>
+          <p class="meta">6.3% ABV · 31 IBU</p>
+          <p>Chocolate oscuro, madera y final seco. Oscura sin pesadez.</p>
+          <p class="price">$90 MXN</p>
+          <button class="btn btn-ghost">Agregar al carrito</button>
+        </article>
+        <article class="beer-card reveal-up" data-type="Session IPA">
+          <img class="beer-photo" src="assets/images/beers/session-patio.svg" alt="Session IPA Patio Electrico ligera y citrica" loading="lazy" decoding="async" fetchpriority="low" />
+          <span class="tag">Session IPA</span>
+          <h3>Patio Electrico</h3>
+          <p class="meta">4.6% ABV · 40 IBU</p>
+          <p>Limon, pino y trago agil. Hecha para segunda ronda sin culpa.</p>
+          <p class="price">$79 MXN</p>
+          <button class="btn btn-ghost">Agregar al carrito</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="barriles" class="section kegs">
+      <div class="split reveal-up">
+        <article>
+          <p class="eyebrow">Experiencia en barril</p>
+          <h2>Barril: sabor directo, espuma precisa, aroma completo.</h2>
+          <p>
+            En barril, el gas, la temperatura y el servicio elevan cada estilo.
+            Menos oxidacion, textura mas cremosa y perfil aromatico mas nitido.
+          </p>
+          <ul class="keg-list">
+            <li>Eventos desde 20 hasta 200 personas</li>
+            <li>Asesoria de estilos segun menu y clima</li>
+            <li>Soporte de tiraje y cristaleria</li>
+          </ul>
+          <a class="btn btn-primary" href="#contacto">Solicitar barril</a>
+        </article>
+        <aside class="keg-card">
+          <p class="eyebrow">Conversion rapida</p>
+          <h3>Recibe cotizacion en menos de 2 horas</h3>
+          <p>Compartenos fecha, asistentes y ciudad. Te respondemos por WhatsApp o correo.</p>
+          <a class="btn btn-outline" href="https://wa.me/5210000000000" target="_blank" rel="noreferrer">Abrir WhatsApp</a>
+        </aside>
+      </div>
+    </section>
+
+    <section id="tienda" class="section store-portal">
+      <div class="section-header reveal-up">
+        <p class="eyebrow">Tienda independiente</p>
+        <h2>Compra en una pagina separada</h2>
+        <p>La tienda opera de forma independiente al sitio principal para crecer checkout y catalogo sin friccion.</p>
+      </div>
+      <div class="store-portal-card reveal-up">
+        <p>Encontraras cervezas, packs y merch en un flujo dedicado.</p>
+        <a class="btn btn-primary" href="tienda.html">Abrir tienda</a>
+      </div>
+    </section>
+
+    <section class="section gallery" aria-label="Galeria lifestyle">
+      <div class="section-header reveal-up">
+        <p class="eyebrow">Lifestyle</p>
+        <h2>Documental de nuestra barra</h2>
+      </div>
+      <div class="gallery-grid">
+        <picture class="reveal-up">
+          <source srcset="assets/images/process.avif" type="image/avif" />
+          <source srcset="assets/images/process.webp" type="image/webp" />
+          <img src="assets/images/process-brand.svg" alt="Proceso de elaboracion con tanques de cobre" loading="lazy" decoding="async" fetchpriority="low" />
+        </picture>
+        <picture class="reveal-up">
+          <source srcset="assets/images/friends.avif" type="image/avif" />
+          <source srcset="assets/images/friends.webp" type="image/webp" />
+          <img src="assets/images/friends-brand.svg" alt="Clientes brindando en bar industrial" loading="lazy" decoding="async" fetchpriority="low" />
+        </picture>
+        <picture class="reveal-up">
+          <source srcset="assets/images/bar.avif" type="image/avif" />
+          <source srcset="assets/images/bar.webp" type="image/webp" />
+          <img src="assets/images/bar-brand.svg" alt="Barra de cerveza artesanal con ambiente calido" loading="lazy" decoding="async" fetchpriority="low" />
+        </picture>
+      </div>
+    </section>
+
+    <section id="contacto" class="section contact">
+      <div class="split reveal-up">
+        <article>
+          <p class="eyebrow">Contacto</p>
+          <h2>Hablemos de tu evento, barra o pedido mayorista.</h2>
+          <p>Taproom: Calle Fundicion 24, Monterrey, MX</p>
+          <p>Instagram: @cosaconorte</p>
+          <p>TikTok: @cosaconorte.brew</p>
+        </article>
+        <form class="contact-form" aria-label="Formulario de contacto">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required />
+
+          <label for="email">Correo</label>
+          <input id="email" name="email" type="email" placeholder="tu@email.com" required />
+
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuantos asistentes, fecha y ciudad..." required></textarea>
+
+          <button class="btn btn-primary" type="submit">Enviar solicitud</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div class="mobile-sticky-cta">
+    <a href="#catalogo">Ver catalogo</a>
+    <a href="tienda.html">Ir a tienda</a>
+  </div>
+
+  <footer class="site-footer">
+    <p>Cosaco Norte · Cerveza artesanal premium · Hecha en lotes pequenos</p>
+    <p class="author-credit">Sitio web elaborado por: Ing. Enrique Osuna</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

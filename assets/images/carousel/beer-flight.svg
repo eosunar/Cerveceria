@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="Beer flight degustacion">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#15120e"/><stop offset="1" stop-color="#302216"/></linearGradient></defs>
+  <rect width="1200" height="520" fill="url(#bg)"/>
+  <rect x="120" y="330" width="960" height="90" rx="14" fill="#4a3725"/>
+  <g><rect x="180" y="190" width="88" height="145" rx="20" fill="#d9a150"/><rect x="330" y="180" width="88" height="155" rx="20" fill="#cb8f3a"/><rect x="480" y="170" width="88" height="165" rx="20" fill="#9b6729"/><rect x="630" y="165" width="88" height="170" rx="20" fill="#5f3b25"/><rect x="780" y="176" width="88" height="159" rx="20" fill="#e2bf76"/><rect x="930" y="188" width="88" height="147" rx="20" fill="#b97834"/></g>
+  <text x="70" y="85" fill="#f4e9d7" font-size="46" font-family="Georgia, serif">Beer Flight de Temporada</text>
+</svg>

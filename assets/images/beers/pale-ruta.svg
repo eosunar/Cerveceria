@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-label="Pale ale fresca">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14120d"/><stop offset="1" stop-color="#3a2f1b"/></linearGradient>
+    <linearGradient id="beer" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efbe64"/><stop offset="1" stop-color="#b07a2b"/></linearGradient>
+  </defs>
+  <rect width="900" height="560" fill="url(#bg)"/>
+  <rect x="318" y="122" width="264" height="356" rx="28" fill="#f4ebdb" opacity="0.13"/>
+  <rect x="340" y="212" width="220" height="244" rx="18" fill="url(#beer)" opacity="0.88"/>
+  <ellipse cx="450" cy="212" rx="110" ry="30" fill="#f7e7c7" opacity="0.64"/>
+  <circle cx="160" cy="100" r="90" fill="#efbe64" opacity="0.12"/>
+  <text x="60" y="500" fill="#f3e6d0" font-size="54" font-family="Georgia, serif">PALE ALE</text>
+  <text x="60" y="535" fill="#d6c19f" font-size="24" font-family="Arial, sans-serif">Mandarina · Pan tostado</text>
+</svg>

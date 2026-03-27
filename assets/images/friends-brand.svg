@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="750" viewBox="0 0 1000 750" role="img" aria-label="Lifestyle en taproom">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#15130f"/>
+      <stop offset="100%" stop-color="#2d2218"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="750" fill="url(#bg)"/>
+  <circle cx="300" cy="310" r="88" fill="#f1d19f" fill-opacity="0.2"/>
+  <circle cx="500" cy="300" r="95" fill="#f1d19f" fill-opacity="0.24"/>
+  <circle cx="700" cy="310" r="90" fill="#f1d19f" fill-opacity="0.2"/>
+  <rect x="230" y="370" width="140" height="180" rx="42" fill="#c18b42" fill-opacity="0.24"/>
+  <rect x="430" y="360" width="140" height="190" rx="42" fill="#c18b42" fill-opacity="0.28"/>
+  <rect x="630" y="370" width="140" height="180" rx="42" fill="#c18b42" fill-opacity="0.24"/>
+  <rect x="120" y="560" width="760" height="70" rx="20" fill="#3f2f20"/>
+  <text x="500" y="690" text-anchor="middle" fill="#f5efe3" font-size="48" font-family="Georgia, serif">Taproom Moments</text>
+</svg>

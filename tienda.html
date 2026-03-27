@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tienda | Cosaco Norte</title>
+  <meta name="description" content="Tienda independiente de Cosaco Norte: cerveza artesanal y merch." />
+  <link rel="preload" as="image" href="img/img-beer.jpg" fetchpriority="high" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="tienda.css" />
+</head>
+<body>
+  <header class="shop-header">
+    <a class="shop-brand" href="index.html">← Volver al sitio</a>
+    <h1>Tienda Cosaco Norte</h1>
+    <button class="cart-chip" id="cartChip" aria-label="Carrito">Carrito (0)</button>
+  </header>
+
+  <main class="shop-main">
+    <section class="shop-hero">
+      <p class="eyebrow">Tienda independiente</p>
+      <h2>Cerveza y merch en un espacio propio</h2>
+      <p>Este modulo funciona separado del sitio principal para operar catalogo y compra de forma independiente.</p>
+    </section>
+
+    <section class="shop-grid" aria-label="Productos tienda">
+      <article class="shop-card" data-name="Pack Degustacion 6" data-price="499">
+        <img src="img/img-beer.jpg" alt="Pack degustacion" loading="eager" decoding="async" fetchpriority="high" />
+        <h3>Pack Degustacion 6</h3>
+        <p>Seis estilos curados por temporada.</p>
+        <p class="price">$499 MXN</p>
+        <button class="add-btn">Agregar al carrito</button>
+      </article>
+
+      <article class="shop-card" data-name="Session IPA x4" data-price="299">
+        <img src="img/bar.jpg" alt="Session IPA" loading="lazy" decoding="async" fetchpriority="low" />
+        <h3>Session IPA x4</h3>
+        <p>Pack ligero y citrico para compartir.</p>
+        <p class="price">$299 MXN</p>
+        <button class="add-btn">Agregar al carrito</button>
+      </article>
+
+      <article class="shop-card" data-name="Stout Reserva x4" data-price="339">
+        <img src="img/bar2.jpg" alt="Stout reserva" loading="lazy" decoding="async" fetchpriority="low" />
+        <h3>Stout Reserva x4</h3>
+        <p>Cacao y cafe con cuerpo sedoso.</p>
+        <p class="price">$339 MXN</p>
+        <button class="add-btn">Agregar al carrito</button>
+      </article>
+
+      <article class="shop-card" data-name="Vaso Teku Grabado" data-price="279">
+        <img src="img/people-in-the-bar.jpg" alt="Vaso teku" loading="lazy" decoding="async" fetchpriority="low" />
+        <h3>Vaso Teku Grabado</h3>
+        <p>Cristaleria premium para potenciar aroma.</p>
+        <p class="price">$279 MXN</p>
+        <button class="add-btn">Agregar al carrito</button>
+      </article>
+
+      <article class="shop-card" data-name="Playera Taproom" data-price="460">
+        <img src="img/exterior-bar.jpg" alt="Playera de marca" loading="lazy" decoding="async" fetchpriority="low" />
+        <h3>Playera Taproom</h3>
+        <p>Algodon pesado y tiraje limitado.</p>
+        <p class="price">$460 MXN</p>
+        <button class="add-btn">Agregar al carrito</button>
+      </article>
+
+      <article class="shop-card" data-name="Gift Card Cosaco Norte" data-price="600">
+        <img src="assets/images/beers/ipa-loba.svg" alt="Gift card" loading="lazy" decoding="async" fetchpriority="low" />
+        <h3>Gift Card Cosaco Norte</h3>
+        <p>Regala experiencia de cerveza artesanal.</p>
+        <p class="price">$600 MXN</p>
+        <button class="add-btn">Agregar al carrito</button>
+      </article>
+    </section>
+  </main>
+
+  <aside class="cart-panel" id="cartPanel" aria-live="polite">
+    <h3>Resumen de carrito</h3>
+    <ul id="cartItems"></ul>
+    <p class="cart-total" id="cartTotal">Total: $0 MXN</p>
+    <button class="checkout-btn">Finalizar compra</button>
+  </aside>
+
+  <footer class="shop-footer">
+    <p>Cosaco Norte · Tienda independiente</p>
+    <p class="author-credit">Sitio web elaborado por: Ing. Enrique Osuna</p>
+  </footer>
+
+  <script src="tienda.js" defer></script>
+</body>
+</html>

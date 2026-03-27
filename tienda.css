@@ -1,0 +1,242 @@
+:root {
+  --bg: #12110f;
+  --line: #3a352d;
+  --text: #f5efe3;
+  --text-soft: #d1c7b4;
+  --accent: #c18b42;
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  background: radial-gradient(circle at 10% 15%, rgba(193, 139, 66, 0.14), transparent 30%), var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+.shop-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 4vw;
+  background: rgba(18, 17, 15, 0.92);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(8px);
+}
+
+.shop-header h1 {
+  margin: 0;
+  text-align: center;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(1.5rem, 2.2vw, 2.2rem);
+}
+
+.shop-brand {
+  color: var(--text-soft);
+  text-decoration: none;
+}
+
+.cart-chip {
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--text);
+  padding: 0.52rem 0.9rem;
+  border-radius: 999px;
+}
+
+.shop-main {
+  width: min(1180px, 92vw);
+  margin: 0 auto;
+  padding: 2rem 0 11rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  color: #f0d6a3;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.shop-hero h2 {
+  margin: 0 0 0.5rem;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(2rem, 4vw, 3.1rem);
+}
+
+.shop-hero p { color: var(--text-soft); }
+
+.shop-grid {
+  margin-top: 1.8rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.shop-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 470px;
+}
+
+.shop-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.shop-card h3,
+.shop-card p,
+.shop-card .price,
+.shop-card .add-btn {
+  margin-left: 0.9rem;
+  margin-right: 0.9rem;
+}
+
+.shop-card h3 {
+  margin-top: 0.85rem;
+  margin-bottom: 0.35rem;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.45rem;
+}
+
+.shop-card p { color: var(--text-soft); }
+
+.shop-card .price {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.add-btn {
+  width: calc(100% - 1.8rem);
+  margin-bottom: 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.65rem 1rem;
+  background: transparent;
+  color: var(--text);
+}
+
+.add-btn:hover { border-color: var(--accent); }
+
+.cart-panel {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  width: min(360px, 92vw);
+  background: rgba(20, 18, 15, 0.95);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 1rem;
+}
+
+.cart-panel h3 {
+  margin: 0 0 0.6rem;
+  font-family: "Cormorant Garamond", serif;
+}
+
+#cartItems {
+  margin: 0;
+  padding-left: 1rem;
+  max-height: 130px;
+  overflow: auto;
+  color: var(--text-soft);
+}
+
+.cart-total {
+  margin: 0.8rem 0;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.checkout-btn {
+  width: 100%;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.72rem 1rem;
+  font-weight: 700;
+  background: var(--accent);
+  color: #16120f;
+}
+
+@media (max-width: 980px) {
+  .shop-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+  .cart-panel {
+    right: 0.7rem;
+    left: 0.7rem;
+    width: auto;
+    max-height: 46vh;
+    overflow: auto;
+  }
+}
+
+@media (max-width: 720px) {
+  .shop-header { grid-template-columns: 1fr; text-align: center; }
+  .shop-brand { justify-self: center; }
+  .cart-chip { justify-self: center; }
+  .shop-grid { grid-template-columns: 1fr; }
+
+  .shop-main {
+    padding-bottom: 1.2rem;
+  }
+
+  .cart-panel {
+    position: static;
+    width: 100%;
+    margin: 1rem auto 0;
+    max-height: none;
+  }
+}
+
+@media (max-width: 390px) {
+  .shop-header {
+    padding: 0.75rem 3.2vw;
+    gap: 0.65rem;
+  }
+
+  .shop-header h1 {
+    font-size: 1.42rem;
+  }
+
+  .shop-brand,
+  .cart-chip {
+    font-size: 0.84rem;
+  }
+
+  .shop-card h3 {
+    font-size: 1.32rem;
+  }
+
+  .add-btn,
+  .checkout-btn {
+    padding-top: 0.8rem;
+    padding-bottom: 0.8rem;
+  }
+}
+
+.shop-footer {
+  width: min(1180px, 92vw);
+  margin: 1rem auto 2rem;
+  text-align: center;
+  color: var(--text-soft);
+  border-top: 1px solid var(--line);
+  padding-top: 1rem;
+}
+
+.shop-footer .author-credit {
+  margin: 0.35rem 0 0;
+  color: #ebd8b6;
+  font-size: 0.88rem;
+}
